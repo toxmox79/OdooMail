@@ -18,12 +18,12 @@
       <h1>Report Designer <small>QWeb PWA</small></h1>
     </div>
     <div class="toolbar-actions">
-      <button id="btn-install" class="btn btn-accent hidden">App installieren</button>
-      <button id="btn-new" class="btn btn-secondary">Neu</button>
-      <button id="btn-import" class="btn btn-secondary">XML Import</button>
+      <button type="button" id="btn-install" class="btn btn-accent hidden">App installieren</button>
+      <button type="button" id="btn-new" class="btn btn-secondary">Neu</button>
+      <button type="button" id="btn-import" class="btn btn-secondary">XML Import</button>
       <input type="file" id="file-import" accept=".xml" class="hidden" />
-      <button id="btn-export-xml" class="btn btn-primary">QWeb XML Export</button>
-      <button id="btn-print" class="btn btn-secondary">PDF Vorschau</button>
+      <button type="button" id="btn-export-xml" class="btn btn-primary">QWeb XML Export</button>
+      <button type="button" id="btn-print" class="btn btn-secondary">PDF Vorschau</button>
     </div>
   </header>
 
@@ -35,7 +35,7 @@
       <div class="component-list">
         <div class="comp-item" draggable="true" data-type="header">
           <strong>Kopfbereich (Header)</strong>
-          <span>Firmenlogo & Adresse (res_company)</span>
+          <span>Firmenlogo &amp; Adresse (res_company)</span>
         </div>
         <div class="comp-item" draggable="true" data-type="address">
           <strong>Empfänger-Block</strong>
@@ -63,14 +63,14 @@
         </div>
         <div class="comp-item" draggable="true" data-type="signature">
           <strong>Unterschriftsfeld</strong>
-          <span>Datum, Ort & Unterschrift</span>
+          <span>Datum, Ort &amp; Unterschrift</span>
         </div>
       </div>
 
       <div class="template-presets">
         <h3>Vorlagen</h3>
-        <button class="btn btn-small" data-preset="sale">Verkaufsangebot (sale.order)</button>
-        <button class="btn btn-small" data-preset="invoice">Rechnung (account.move)</button>
+        <button type="button" class="btn btn-small" data-preset="sale">Verkaufsangebot (sale.order)</button>
+        <button type="button" class="btn btn-small" data-preset="invoice">Rechnung (account.move)</button>
       </div>
     </aside>
 
@@ -79,7 +79,7 @@
       <div class="canvas-controls">
         <label>Report-Name: <input type="text" id="report-name" value="report_custom_document" /></label>
         <label>Odoo Model: <input type="text" id="report-model" value="sale.order" /></label>
-        <span id="status-badge" class="status-saved">Lokal gespeichert</span>
+        <span id="status-badge" class="status-saved">Bereit</span>
       </div>
       <div class="page-wrapper">
         <div id="a4-canvas" class="a4-page" aria-label="A4 Report Arbeitsfläche">
@@ -91,8 +91,8 @@
     <!-- Right Sidebar: Properties & Live XML -->
     <aside class="sidebar-right">
       <div class="tabs">
-        <button class="tab-btn active" data-tab="props">Eigenschaften</button>
-        <button class="tab-btn" data-tab="xml">QWeb XML</button>
+        <button type="button" class="tab-btn active" data-tab="props">Eigenschaften</button>
+        <button type="button" class="tab-btn" data-tab="xml">QWeb XML</button>
       </div>
 
       <div id="tab-props" class="tab-content active">
@@ -101,27 +101,27 @@
         </div>
         <form id="inspector-form" class="hidden">
           <div class="form-group">
-            <label>Element-Typ</label>
+            <label for="prop-type">Element-Typ</label>
             <input type="text" id="prop-type" disabled />
           </div>
           <div class="form-group">
-            <label>Titel / Beschriftung</label>
+            <label for="prop-label">Titel / Beschriftung</label>
             <input type="text" id="prop-label" />
           </div>
           <div class="form-group">
-            <label>QWeb Ausdruck (t-field / t-esc)</label>
+            <label for="prop-qweb">QWeb Ausdruck (t-field / t-esc)</label>
             <input type="text" id="prop-qweb" placeholder="z.B. doc.name" />
           </div>
           <div class="form-group">
-            <label>Inhalt / HTML</label>
+            <label for="prop-content">Inhalt / HTML</label>
             <textarea id="prop-content" rows="5"></textarea>
           </div>
           <div class="form-group">
-            <label>Schriftgröße (px)</label>
+            <label for="prop-fontsize">Schriftgröße (px)</label>
             <input type="number" id="prop-fontsize" min="8" max="36" value="12" />
           </div>
           <div class="form-group">
-            <label>Ausrichtung</label>
+            <label for="prop-align">Ausrichtung</label>
             <select id="prop-align">
               <option value="left">Links</option>
               <option value="center">Zentriert</option>
@@ -129,8 +129,8 @@
             </select>
           </div>
           <div class="inspector-actions">
-            <button type="button" id="btn-move-up" class="btn btn-small">↑ Hoch</button>
-            <button type="button" id="btn-move-down" class="btn btn-small">↓ Runter</button>
+            <button type="button" id="btn-move-up" class="btn btn-small">&#8593; Hoch</button>
+            <button type="button" id="btn-move-down" class="btn btn-small">&#8595; Runter</button>
             <button type="button" id="btn-delete-block" class="btn btn-danger btn-small">Löschen</button>
           </div>
         </form>
@@ -138,7 +138,7 @@
 
       <div id="tab-xml" class="tab-content">
         <div class="xml-actions">
-          <button id="btn-copy-xml" class="btn btn-small">XML kopieren</button>
+          <button type="button" id="btn-copy-xml" class="btn btn-small">XML kopieren</button>
         </div>
         <pre id="xml-preview" class="code-box"></pre>
       </div>

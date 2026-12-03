@@ -27,7 +27,6 @@ body {
 
 .hidden { display: none !important; }
 
-/* Topbar */
 .topbar {
   background: var(--odoo-purple);
   color: #fff;
@@ -89,7 +88,6 @@ body {
 .btn-small:hover { background: #dfe4ea; }
 .btn-danger { background: #e74c3c; color: #fff; }
 
-/* Workspace Layout */
 .workspace {
   display: grid;
   grid-template-columns: 260px 1fr 320px;
@@ -152,7 +150,6 @@ body {
   color: var(--text-muted);
 }
 
-/* Center Canvas */
 .canvas-area {
   display: flex;
   flex-direction: column;
@@ -204,7 +201,6 @@ body {
   outline: 2px dashed var(--odoo-teal);
 }
 
-/* Report Blocks inside A4 */
 .report-block {
   border: 1px dashed transparent;
   padding: 8px;
@@ -256,7 +252,6 @@ body {
   font-weight: bold;
 }
 
-/* Right Sidebar */
 .tabs {
   display: flex;
   border-bottom: 1px solid var(--border-color);
@@ -324,7 +319,6 @@ body {
   line-height: 1.45;
 }
 
-/* Print / PDF Mode */
 @media print {
   body * { visibility: hidden; }
   .a4-page, .a4-page * { visibility: visible; }

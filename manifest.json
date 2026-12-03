@@ -1,7 +1,7 @@
 {
   "name": "Odoo QWeb Report Designer",
   "short_name": "Odoo Designer",
-  "description": "Offline-fähiger visueller QWeb Report Designer für Odoo als Progressive Web App.",
+  "description": "Offline-faehiger visueller QWeb Report Designer fuer Odoo als Progressive Web App.",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#f0f2f5",
