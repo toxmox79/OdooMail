@@ -219,7 +219,9 @@ function generateQWebXML() {
             </tbody>
           </table>`;
     }
-    return `          <!-- ${b.label} -->
+    return `
+  // ${b.label}
+  <div>...</div>
           <div style="${style}" t-field="${b.qweb || 'doc.name'}">
             ${b.content.replace(/<[^>]*>?/gm, '').trim()}
           </div>`;
